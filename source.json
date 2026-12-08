@@ -3,7 +3,7 @@
   "identifier": "com.arad00ak.discord-source",
   "subtitle": "Discord App Store builds for sideloading.",
   "description": "An unofficial source for decrypted Discord App Store builds. This project does not add tweaks or other modifications.",
-  "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/09/73/21097332-7d72-6873-0064-d9942b051fec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/3e/be/ba3ebe50-eeef-1d18-4e11-4bf28f57cdf6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "website": "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746",
   "tintColor": "5865F2",
   "apps": [
@@ -13,10 +13,20 @@
       "developerName": "Discord Inc.",
       "subtitle": "The standard Discord app with no tweaks added.",
       "localizedDescription": "A decrypted Discord App Store build for sideloading. This source is unofficial and is not affiliated with Discord Inc.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/09/73/21097332-7d72-6873-0064-d9942b051fec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/3e/be/ba3ebe50-eeef-1d18-4e11-4bf28f57cdf6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "tintColor": "5865F2",
       "category": "social",
       "versions": [
+        {
+          "version": "357.0",
+          "buildVersion": "125982",
+          "date": "2026-12-07T19:41:30Z",
+          "localizedDescription": "We’ve been hard at work making Discord better for you. This includes bug fixes and performance enhancements. For more detailed information, go to your profile in the app and scroll down to “What’s New”.",
+          "downloadURL": "https://github.com/AlfaActa/discord-altstore-source/releases/download/discord-v357.0-b125982/Discord_357.0_125982.ipa",
+          "size": 120955790,
+          "sha256": "cadf3c84a3d4bc328e0df54d33461e59a2ac4647df1ee61847ffe49af309a02d",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "356.0",
           "buildVersion": "125033",
@@ -186,10 +196,10 @@
           "NSUserTrackingUsageDescription": "Allowing tracking helps us show you Quests for games you play or are interested in. You can opt out anytime in your iOS settings."
         }
       },
-      "version": "356.0",
-      "versionDate": "2026-11-30T18:26:51Z",
-      "size": 125902818,
-      "downloadURL": "https://github.com/AlfaActa/discord-altstore-source/releases/download/discord-v356.0-b125033/Discord_356.0_125033.ipa",
+      "version": "357.0",
+      "versionDate": "2026-12-07T19:41:30Z",
+      "size": 120955790,
+      "downloadURL": "https://github.com/AlfaActa/discord-altstore-source/releases/download/discord-v357.0-b125982/Discord_357.0_125982.ipa",
       "minOSVersion": "16.0",
       "screenshots": {
         "iphone": [
