@@ -28,7 +28,7 @@ python updater.py update "https://apps.apple.com/app/id985746746"
 To use an IPA you already downloaded:
 
 ```powershell
-python updater.py update --ipa "C:\path\to\Discord.ipa" "https://apps.apple.com/app/id985746746"
+python updater.py update --ipa Discord.ipa "https://apps.apple.com/app/id985746746"
 ```
 
 A local update rewrites `source.json`. Publishing the IPA as a GitHub release is done by the Update source workflow.
