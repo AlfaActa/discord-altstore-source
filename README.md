@@ -4,7 +4,7 @@
 
 Unofficial AltSource feed for the standard Discord App Store IPA. The updater gets it from [Eevee IPA Decrypter](https://t.me/eeveedecrypterbot) and makes no tweaks or other changes.
 
-Works with KSign, AltStore Classic, SideStore, Scarlet, ESign, Feather, GBox, Sideloadly, and TrollStore. AltStore PAL is not supported.
+Works with KSign, AltStore Classic, SideStore, Scarlet, ESign, Feather, GBox, and TrollStore. Sideloadly can install an IPA from a release, but it cannot add this source URL. AltStore PAL is not supported.
 
 ## Source URL
 
@@ -16,17 +16,22 @@ https://raw.githubusercontent.com/AlfaActa/discord-altstore-source/main/source.j
 
 ## Run locally
 
+Asking Eevee for the IPA needs the packages in `requirements.txt` and the `TELEGRAM_API_ID`, `TELEGRAM_API_HASH`, `TELEGRAM_SESSION`, and `EEVEE_BOT_ID` environment variables.
+
 To ask Eevee for the IPA and update the local source:
 
 ```powershell
-python updater.py update "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746"
+python -m pip install -r requirements.txt
+python updater.py update "https://apps.apple.com/app/id985746746"
 ```
 
 To use an IPA you already downloaded:
 
 ```powershell
-python updater.py update "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746" --ipa "C:\path\to\Discord.ipa"
+python updater.py update --ipa "C:\path\to\Discord.ipa" "https://apps.apple.com/app/id985746746"
 ```
+
+A local update rewrites `source.json`. Publishing the IPA as a GitHub release is done by the Update source workflow.
 
 ## Trust
 
